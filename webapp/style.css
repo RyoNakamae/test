@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#viewDiv {
+  height: 100%;
+  width: 100%;
+}
+
+#header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(4px);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#header h1 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a2e;
+  white-space: nowrap;
+}
+
+#header .subtitle {
+  font-size: 12px;
+  color: #666;
+}
+
+#header .badge {
+  margin-left: auto;
+  font-size: 11px;
+  color: #0079c1;
+  background: #e8f4fd;
+  padding: 3px 8px;
+  border-radius: 12px;
+  white-space: nowrap;
+}

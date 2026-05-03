@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>国土数値情報 GIS デモ</title>
+
+    <!-- ArcGIS Maps SDK for JavaScript (CDN) -->
+    <link
+      rel="stylesheet"
+      href="https://js.arcgis.com/4.31/esri/themes/light/main.css"
+    />
+    <script src="https://js.arcgis.com/4.31/"></script>
+
+    <!-- アプリ設定（scripts/04_generate_config.py で生成） -->
+    <script src="config.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 id="map-title">国土数値情報 GIS デモ</h1>
+      <span class="subtitle">行政区域（N03）/ ArcGIS Online</span>
+      <span class="badge">国土数値情報 × ArcGIS Online</span>
+    </div>
+
+    <div id="viewDiv"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

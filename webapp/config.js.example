@@ -1,0 +1,8 @@
+// このファイルをコピーして config.js を作成し、値を設定してください
+// または scripts/04_generate_config.py を実行すると自動生成されます
+const APP_CONFIG = {
+  apiKey: "your_api_key_here",
+  webMapId: "your_webmap_item_id_here",
+  center: [139.69, 35.68],
+  zoom: 10
+};
