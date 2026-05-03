@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gis-mcp": {
+      "command": ".venv/bin/gis-mcp",
+      "args": ["--storage-path", "./outputs"],
+      "env": {}
+    }
+  }
+}
