@@ -1,0 +1,12 @@
+{
+  "sandbox": {
+    "network": {
+      "allowedDomains": [
+        "*.arcgis.com",
+        "arcgis.com",
+        "*.esri.com",
+        "esri.com"
+      ]
+    }
+  }
+}
