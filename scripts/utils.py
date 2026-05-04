@@ -10,13 +10,15 @@ OUTPUTS_DIR = PROJECT_ROOT / "outputs"
 
 
 def get_agol_connection():
-    """Return authenticated GIS object using API key from .env."""
+    """Return authenticated GIS object using username/password from .env."""
     load_dotenv(PROJECT_ROOT / ".env")
-    api_key = os.environ.get("ARCGIS_API_KEY")
-    if not api_key:
-        raise ValueError("ARCGIS_API_KEY が .env に設定されていません")
+    username = os.environ.get("ARCGIS_USERNAME")
+    password = os.environ.get("ARCGIS_PASSWORD")
+    if not username or not password:
+        raise ValueError("ARCGIS_USERNAME / ARCGIS_PASSWORD が .env に設定されていません")
 
     from arcgis.gis import GIS
-    gis = GIS("https://www.arcgis.com", api_key=api_key)
-    print(f"ArcGIS Online に接続しました (API Key)")
+    gis = GIS("https://www.arcgis.com", username=username, password=password)
+    print(f"ArcGIS Online に接続しました (ユーザー: {gis.properties.user.username})")
     return gis
+
